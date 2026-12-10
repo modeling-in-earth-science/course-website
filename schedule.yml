@@ -1,0 +1,93 @@
+# The schedule, one entry per week. Edit text here; the Schedule page and the
+# "This week" box on the home page are built from this file.
+#
+# first-monday sets the dates: week N starts first-monday + 7*(N-1) days.
+# To move a single week (spring break, a holiday), give it its own `dates:`.
+first-monday: 2027-01-11   # TODO: confirm the first Monday of the semester
+
+# Optional per-week fields:
+#   tags:  lab, stretch, project   (small colored labels)
+#   links: buttons on the right. Use `href:` for a live link, or leave it out
+#          and the button shows as "coming soon".
+
+weeks:
+  - week: 1
+    unit: "Unit 1 · What a model is · Weeks 1–2"
+    mon: "Syllabus and setup (course repo and personal repo), then: what is a model? Reservoirs, fluxes, steps in model building"
+    wed: "Newton's cooling as a model: from a sentence to dT/dt = −k(T − T_env). Live demo: step it forward in a loop"
+    reading: "S&K Ch 1, pp. 1–11 (skip pp. 14–20). V Ch 2 (Eq. 2.4)"
+    links:
+      - text: Week 1 materials
+  - week: 2
+    mon: "Radioactive decay: Δt → 0 and where e comes from"
+    wed: "Analytical solutions for both ODEs: separation of variables. Live demo: exact vs. stepped curve"
+    reading: "V Ch 2 (Eqs. 2.5–2.9). NB Ch 2. Watch: 3Blue1Brown on e and on differential equations"
+  - week: 3
+    unit: "Unit 2 · Solving ODEs numerically · Weeks 3–7"
+    mon: "Explicit (forward) Euler. Live demo: the Δt = 15 blow-up"
+    wed: "Stability, and implicit Euler as the fix"
+    reading: "V 3.1.1–3.1.3"
+  - week: 4
+    mon: "Accuracy, error, and Runge-Kutta (RK2, RK4)"
+    wed: "First full lab: Euler vs. RK on decay, then RK4 on the Lorenz equations"
+    reading: "V 3.1.4. NB Ch 3, §3.1. B&K 3.1–3.3 (pp. 41–50)"
+    tags: [lab]
+    links:
+      - text: Lab 4 notebook
+        href: notebooks/lab04_runge_kutta_lorenz.html
+  - week: 5
+    mon: "Nonlinear ODEs: soil drainage and bisection"
+    wed: "Lab: the implicit nonlinear solver"
+    reading: "V 3.2. NB Ch 3, §3.2 and exercises"
+    tags: [lab]
+  - week: 6
+    mon: "Box models I: one reservoir, steady state, residence time"
+    wed: "Lab: a zero-dimensional energy-balance climate model. ODE project assigned"
+    reading: "S&K Ch 3"
+    tags: [lab, project]
+  - week: 7
+    mon: "Box models II: coupled reservoirs (systems of ODEs)"
+    wed: "Lab: a coupled two-box model (carbon cycle, or soil water feeding runoff)"
+    reading: "S&K Ch 3"
+    tags: [lab]
+  - week: 8
+    unit: "Unit 3 · Space and diffusion · Weeks 8–12"
+    mon: "Derivatives in space: finite differences and Taylor series"
+    wed: "Lab: checking order of accuracy"
+    reading: "V Ch 4. NB Ch 4. B&K 4.1 optional. Watch: 3Blue1Brown, Taylor series"
+    tags: [lab]
+  - week: 9
+    mon: "From ODEs to PDEs: the heat equation and hillslope diffusion are the same equation"
+    wed: "FTCS in 1D: a cooling rod and a degrading fault scarp"
+    reading: "V 6.1–6.2. S&K Ch 4. Watch: 3Blue1Brown, PDEs"
+  - week: 10
+    mon: "ODE project lightning talks"
+    wed: "Lab: Dirichlet boundaries and stability"
+    reading: "V 6.3.1–6.3.2. NB Ch 6"
+    tags: [lab, project]
+  - week: 11
+    mon: "Lab: Neumann (no-flux) boundaries. PDE project assigned"
+    wed: "Implicit diffusion and Crank-Nicolson"
+    reading: "V 6.3.3. NB Ch 6 exercises. B&K 4.3–4.4"
+    tags: [lab, project, stretch]
+  - week: 12
+    mon: "2D diffusion: hillslopes on a grid, the grid Landlab uses"
+    wed: "Advection: why FTCS fails. A knickpoint migrating upstream, a tracer carried by wind"
+    reading: "B&K 4.7. V 7.1–7.3"
+    tags: [stretch]
+  - week: 13
+    unit: "Unit 4 · Transport, Landlab and projects · Weeks 13–15"
+    mon: "Lab: upwind scheme, Courant number, numerical diffusion"
+    wed: "Advection-diffusion and the Péclet number. The Exner equation"
+    reading: "NB Ch 7. V Ch 8. B&K 4.8.3 optional"
+    tags: [lab]
+  - week: 14
+    mon: "Lab: contaminant transport in an aquifer"
+    wed: "Landlab session: grids, components, and a diffusion plus stream-power landscape"
+    reading: "NB Ch 8. Landlab tutorials. Hobley et al. (2017)"
+    tags: [lab, stretch]
+  - week: 15
+    mon: "Beyond this course: shallow-water floods; Monte Carlo landslide susceptibility"
+    wed: "PDE project presentations and wrap-up"
+    reading: "S&K Ch 10 skim. Strauch et al. (2018)"
+    tags: [project, stretch]

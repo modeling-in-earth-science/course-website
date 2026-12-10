@@ -1,0 +1,8 @@
+project:
+  output-dir: _site-plain
+website:
+  navbar:
+    background: "#ffffff"
+format:
+  html:
+    theme: [cosmo, assets/course.scss, assets/skin-plain.scss]

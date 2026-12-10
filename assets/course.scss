@@ -1,0 +1,175 @@
+/*-- scss:defaults --*/
+// Same palette as the Python course site
+$slate:  #2c3a47 !default;
+$sand:   #c9b99a !default;
+$stone:  #8c7b6b !default;
+$cream:  #f7f3ec !default;
+$deep:   #1a2530 !default;
+$accent: #b85c38 !default;
+$muted:  #6b7a8d !default;
+$green:  #4a7c59 !default;
+
+$body-bg: $cream !default;
+$body-color: $slate !default;
+$link-color: $accent !default;
+$primary: $accent !default;
+$font-family-sans-serif: "DM Sans", system-ui, sans-serif !default;
+$font-family-monospace: "Source Code Pro", ui-monospace, monospace !default;
+$headings-font-family: "Playfair Display", Georgia, serif !default;
+$headings-color: $deep !default;
+$headings-font-weight: 600 !default;
+$font-size-root: 17px !default;
+$navbar-fg: #e9e2d6 !default;
+$navbar-hl: #ffffff !default;
+$footer-bg: $cream !default;
+$code-color: $accent !default;
+
+$card-bg: #fff !default;
+$radius: 8px !default;
+$label-font: $font-family-monospace !default;
+$label-case: uppercase !default;
+$label-spacing: .12em !default;
+$label-size: .72rem !default;
+$hero-title-size: clamp(1.8rem, 3vw, 2.5rem) !default;
+$max-width: 1600px !default;
+/*-- scss:rules --*/
+:root {
+  --rule: rgba(140, 123, 107, 0.28);
+  --page-pad: clamp(1rem, 2.5vw, 2.5rem);
+}
+
+// ---- Width: use the screen, small side margins ----
+#quarto-content.page-columns {
+  display: block !important;
+  max-width: $max-width;
+  margin: 0 auto;
+  padding: 0 var(--page-pad);
+}
+main.content { margin-top: 0; }
+#title-block-header { margin-top: 1.25rem; }
+.navbar > .navbar-container,
+.nav-footer { max-width: $max-width; margin: 0 auto; padding-left: var(--page-pad); padding-right: var(--page-pad); }
+
+// Notebook pages: keep long text lines readable, but still wide
+.notebook-page main.content { max-width: 1150px; }
+
+.navbar { padding-top: .35rem; padding-bottom: .35rem; }
+.navbar-title { font-family: $headings-font-family; font-weight: 600; letter-spacing: .01em; }
+.navbar .nav-link {
+  font-family: $font-family-monospace; font-size: .78rem; font-weight: 600;
+  letter-spacing: .08em; text-transform: uppercase;
+}
+.navbar .nav-link.active { color: #fff !important; box-shadow: inset 0 -2px 0 $accent; }
+
+h2 { font-size: 1.35rem; padding-bottom: .35rem; border-bottom: 1px solid var(--rule); margin-top: 2rem; }
+h2:first-child { margin-top: 0; }
+
+// ---- Page header band ----
+.course-hero {
+  display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end;
+  gap: 1rem 2rem; padding: 1.4rem 0 1.1rem; margin-bottom: 1.5rem; border-bottom: 1px solid var(--rule);
+  .label { font-family: $font-family-monospace; font-size: .72rem; font-weight: 600; letter-spacing: .15em; text-transform: uppercase; color: $accent; margin-bottom: .3rem; }
+  h1 { font-size: $hero-title-size; margin: 0; line-height: 1.1; }
+  .meta { display: flex; flex-wrap: wrap; gap: .3rem 1.75rem; font-size: .88rem; color: $muted; }
+  .meta strong { color: $slate; font-weight: 500; }
+}
+
+// ---- Home grid: announcements left, sidebar right ----
+.home-grid {
+  display: grid; gap: 2rem 2.5rem;
+  grid-template-columns: minmax(0, 1fr) 340px;
+  @media (max-width: 991px) { grid-template-columns: 1fr; }
+}
+.home-side { display: flex; flex-direction: column; gap: 1.25rem; }
+
+.card-box {
+  background: $card-bg; border: 1px solid var(--rule); border-radius: $radius; padding: 1rem 1.15rem;
+  > h3, .box-title { font-family: $label-font; font-size: $label-size; font-weight: 600; letter-spacing: $label-spacing; text-transform: $label-case; color: $stone; margin: 0 0 .6rem; }
+  p:last-child, ul:last-child { margin-bottom: 0; }
+}
+.this-week {
+  border-left: 4px solid $accent;
+  .wk { font-family: $font-family-monospace; font-size: .75rem; color: $accent; font-weight: 600; }
+  .topic { font-weight: 500; color: $deep; margin: .25rem 0 .1rem; }
+  .day { font-size: .86rem; color: $slate; }
+  .day b { font-family: $font-family-monospace; font-size: .7rem; color: $stone; letter-spacing: .06em; margin-right: .35rem; }
+  .reading { font-size: .82rem; color: $muted; margin-top: .45rem; }
+}
+.quick-links { list-style: none; padding: 0; margin: 0;
+  li { padding: .45rem 0; border-bottom: 1px solid var(--rule); font-size: .9rem; }
+  li:last-child { border-bottom: 0; }
+  a { font-weight: 500; text-decoration: none; }
+  span { display: block; font-size: .78rem; color: $muted; }
+}
+
+// ---- Announcements ----
+.announcements-head { display: flex; align-items: baseline; justify-content: space-between; border-bottom: 1px solid var(--rule); margin-bottom: 1rem;
+  h2 { border: 0; margin: 0; padding-bottom: .35rem; }
+}
+.announcement {
+  background: $card-bg; border: 1px solid var(--rule); border-radius: $radius;
+  padding: 1rem 1.25rem .4rem; margin-bottom: .9rem;
+  &.pinned { border-left: 4px solid $accent; }
+  .ann-meta { display: flex; gap: .6rem; align-items: center; font-family: $font-family-monospace; font-size: .72rem; font-weight: 600; letter-spacing: .06em; color: $stone; text-transform: uppercase; }
+  .ann-new { background: $accent; color: #fff; border-radius: 3px; padding: 1px 6px; }
+  .ann-pin { color: $accent; }
+  h3 { font-size: 1.12rem; margin: .25rem 0 .5rem; }
+  p, li { font-size: .95rem; line-height: 1.65; }
+}
+details.older-announcements {
+  margin-top: .5rem;
+  > summary { cursor: pointer; font-family: $font-family-monospace; font-size: .78rem; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; color: $stone; padding: .5rem 0; }
+  .announcement { padding: .7rem 1.1rem .2rem; }
+  .announcement h3 { font-size: 1rem; }
+}
+
+// ---- Weekly rhythm strip ----
+.rhythm { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1px; background: var(--rule); border: 1px solid var(--rule); border-radius: $radius; overflow: hidden; margin: .5rem 0 1rem;
+  @media (max-width: 700px) { grid-template-columns: repeat(2, 1fr); }
+  > div { background: $card-bg; padding: .8rem .9rem; }
+  .d { font-family: $font-family-monospace; font-size: .68rem; font-weight: 600; letter-spacing: .1em; text-transform: uppercase; color: $accent; }
+  .l { font-weight: 500; color: $deep; font-size: .9rem; margin: .15rem 0; }
+  .x { font-size: .8rem; color: $muted; line-height: 1.4; }
+}
+
+// ---- Schedule ----
+.unit-label { font-family: $label-font; font-size: $label-size; font-weight: 600; letter-spacing: $label-spacing; text-transform: $label-case; color: $stone; padding: 1.5rem 0 .4rem; display: flex; align-items: center; gap: .75rem;
+  &::after { content: ""; flex: 1; height: 1px; background: var(--rule); }
+}
+.week-row {
+  display: grid; grid-template-columns: 110px minmax(0, 1fr) minmax(0, 1fr) minmax(0, .9fr) 150px; gap: 1.25rem;
+  padding: .9rem .75rem; border-bottom: 1px solid var(--rule); border-radius: 6px; align-items: start;
+  &:hover { background: rgba(201, 185, 154, .13); }
+  &.current { background: $card-bg; box-shadow: inset 4px 0 0 $accent; }
+  @media (max-width: 1100px) { grid-template-columns: 90px 1fr; .reading, .links { grid-column: 2; } .day + .day { grid-column: 2; } }
+  .wk { font-family: $font-family-monospace; font-size: .7rem; color: $stone; line-height: 1.5; }
+  .wk b { display: block; color: $accent; font-size: .78rem; }
+  @media (min-width: 1101px) { .day-name { display: none; } }
+  .day-name { font-family: $font-family-monospace; font-size: .66rem; font-weight: 600; letter-spacing: .1em; text-transform: uppercase; color: $stone; }
+  .day p, .reading p { margin: .1rem 0 0; font-size: .9rem; line-height: 1.5; }
+  .reading p { color: $muted; font-size: .84rem; }
+  .links { display: flex; flex-direction: column; gap: 5px; }
+}
+.schedule-head { @extend .week-row; border-bottom: 2px solid var(--rule); padding-top: 0; padding-bottom: .4rem;
+  &:hover { background: none; }
+  div { font-family: $font-family-monospace; font-size: .68rem; font-weight: 600; letter-spacing: .1em; text-transform: uppercase; color: $stone; }
+  @media (max-width: 1100px) { display: none; }
+}
+.tag { display: inline-block; font-family: $font-family-monospace; font-size: .64rem; font-weight: 600; letter-spacing: .04em; padding: 1px 7px; border-radius: 3px; margin: .3rem .25rem 0 0; }
+.tag-lab { background: rgba(74, 124, 89, .13); color: $green; }
+.tag-stretch { background: rgba(201, 185, 154, .45); color: $stone; }
+.tag-project { background: rgba(184, 92, 56, .12); color: $accent; }
+
+.btn-course {
+  display: block; text-align: center; font-family: $font-family-monospace; font-size: .7rem; font-weight: 600; letter-spacing: .04em;
+  text-decoration: none; padding: 5px 10px; border-radius: 4px; background: $slate; color: $cream !important;
+  &:hover { opacity: .85; }
+  &.alt { background: $accent; }
+  &.soon { background: transparent; color: $stone !important; border: 1px dashed var(--rule); pointer-events: none; }
+}
+
+// ---- Notebook listing ----
+.quarto-listing-container-table, .quarto-listing-container-default { max-width: none; }
+.hero-page #title-block-header { display: none; }
+.hero-page main.content { padding-top: 0; }
+.hero-page #quarto-document-content { padding-top: 0 !important; }

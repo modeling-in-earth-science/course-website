@@ -1,0 +1,54 @@
+<script>
+// Small touches that depend on today's date, so they stay right without a rebuild.
+(function () {
+  function day(s) { var p = s.split("-"); return new Date(+p[0], +p[1] - 1, +p[2]); }
+  var today = new Date(); today.setHours(0, 0, 0, 0);
+  var DAY = 864e5;
+
+  // Which week is "this week"? From the Saturday before a week's Monday.
+  function currentWeek(weeks) {
+    if (!weeks || !weeks.length) return null;
+    var cur = null;
+    weeks.forEach(function (w) { if (today >= new Date(day(w.start) - 2 * DAY)) cur = w; });
+    if (cur && today > new Date(+day(cur.start) + 5 * DAY) && cur === weeks[weeks.length - 1]) return { over: true };
+    return cur || { before: weeks[0] };
+  }
+
+  document.addEventListener("DOMContentLoaded", function () {
+    var weeks = window.COURSE_WEEKS, cur = currentWeek(weeks);
+
+    // "New" badge on announcements from the last 5 days
+    document.querySelectorAll(".announcement[data-date]").forEach(function (el) {
+      var age = (today - day(el.dataset.date)) / DAY;
+      if (age >= 0 && age <= 5) {
+        var meta = el.querySelector(".ann-meta");
+        if (meta) meta.insertAdjacentHTML("beforeend", '<span class="ann-new">New</span>');
+      }
+    });
+
+    // Highlight the current week on the schedule page
+    if (cur && cur.week) {
+      var row = document.getElementById("week-" + cur.week);
+      if (row) row.classList.add("current");
+    }
+
+    // Fill the "This week" box on the home page
+    var box = document.getElementById("this-week");
+    if (!box || !cur) return;
+    var esc = function (s) { var d = document.createElement("div"); d.textContent = s; return d.innerHTML; };
+    if (cur.over) { box.innerHTML = '<div class="box-title">This week</div><p>The semester is over. Thanks for a great term!</p>'; return; }
+    var w = cur.week ? cur : cur.before;
+    var start = day(w.start);
+    var label = cur.before
+      ? "Classes start " + start.toLocaleDateString(undefined, { weekday: "long", month: "long", day: "numeric" })
+      : "Week " + w.week + " · " + start.toLocaleDateString(undefined, { month: "short", day: "numeric" });
+    box.innerHTML =
+      '<div class="box-title">' + (cur.before ? "Coming up" : "This week") + "</div>" +
+      '<div class="wk">' + esc(label) + "</div>" +
+      '<div class="day"><b>MON</b>' + esc(w.mon) + "</div>" +
+      '<div class="day" style="margin-top:.35rem"><b>WED</b>' + esc(w.wed) + "</div>" +
+      '<div class="reading">Reading: ' + esc(w.reading) + "</div>" +
+      '<p style="margin:.6rem 0 0;font-size:.85rem"><a href="schedule.html#week-' + w.week + '">Full schedule →</a></p>';
+  });
+})();
+</script>

@@ -1,0 +1,69 @@
+---
+body-classes: hero-page
+title: Syllabus
+---
+
+{{< include _hero.md >}}
+
+:::: {.columns}
+::: {.column width="62%"}
+
+## Course description
+
+This course teaches how to turn a physical process into equations, and those equations into working code. We start with two simple ordinary differential equations, Newton's cooling and radioactive decay. We build up the math slowly: what a rate of change means, where the exponential comes from, and how to solve an equation on paper.
+
+Next we solve the same equations on a computer with Euler and Runge-Kutta methods, and learn why a numerical model can blow up. We apply these tools to box models of Earth systems, such as reservoirs of carbon, water or energy, and to the Lorenz equations, the origin of chaos in weather prediction.
+
+The second half moves from time to space. It covers finite differences, then diffusion (heat flow and hillslope creep), advection (knickpoints migrating up rivers, wind carrying tracers), and advection-diffusion (sediment erosion and deposition, contaminant plumes). The course closes with Landlab, a Python toolkit for landscape evolution, and a look ahead to shallow-water flood models and probabilistic landslide susceptibility.
+
+Students write their own models in Python throughout, and finish with a project built on their own research. Only introductory calculus is assumed, and the math we need is reviewed in class.
+
+## How a week works
+
+From Week 4 on, every week has the same rhythm. Weeks 1–3 are all lecture, with short live code demos.
+
+```{=html}
+<div class="rhythm">
+  <div><div class="d">Monday</div><div class="l">Lecture</div><div class="x">The idea and the derivation, with short live code demos</div></div>
+  <div><div class="d">Mon → Wed</div><div class="l">Reading response</div><div class="x">15–20 min on Brightspace, graded for completion</div></div>
+  <div><div class="d">Wednesday</div><div class="l">Lab</div><div class="x">Build the method piece by piece in a notebook</div></div>
+  <div><div class="d">Wed → Mon</div><div class="l">Homework</div><div class="x">The last Part of the lab, 45–60 min, due Monday</div></div>
+</div>
+```
+
+## Grading
+
+::: {.callout-note appearance="simple"}
+To be finalized. Draft: an ODE project (a box model, ideally from your own research; assigned Week 6, talks Week 10), a PDE project delivered as a notebook on GitHub (assigned Week 11, presented Week 15), about 12 weekly homeworks (lowest 2 dropped), and reading responses graded for completion. Grades are posted on Brightspace.
+:::
+
+:::
+::: {.column width="4%"}
+:::
+::: {.column width="34%"}
+
+::: {.card-box}
+### Texts
+
+- **Main text:** de' Michieli Vitturi, *Principles of Numerical Modelling in Geosciences*. Chapter PDFs are on Brightspace.
+- **Companion notebooks:** [Vitturi notebooks on GitHub](https://github.com/demichie/Principles-of-Numerical-Modelling-in-Geosciences)
+- Slingerland & Kump, *Mathematical Modeling of Earth's Dynamical Systems* (Ch 1 and 3)
+- Becker & Kaus, *Numerical Modeling of Earth Systems* ([doi:10.6084/m9.figshare.1555628](https://doi.org/10.6084/m9.figshare.1555628))
+:::
+
+::: {.card-box}
+### Where things live
+
+- **This website:** what to do each week, and readable copies of the notebooks
+- **GitHub:** where you work. Pull the course-materials repo, copy the notebook into your personal repo's `weekNN/` folder, push your work there
+- **Brightspace:** grades, reading responses, textbook PDFs
+:::
+
+::: {.card-box}
+### Getting help
+
+Office hours: TBD. Policies on late work, accommodations and academic integrity will go here.
+:::
+
+:::
+::::

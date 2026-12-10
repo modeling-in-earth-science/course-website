@@ -1,0 +1,12 @@
+---
+body-classes: hero-page
+title: Schedule
+---
+
+{{< include _hero.md >}}
+
+## Week by week
+
+**V** = Vitturi, *Principles of Numerical Modelling in Geosciences* · **NB** = Vitturi's companion notebooks · **S&K** = Slingerland & Kump · **B&K** = Becker & Kaus lecture notes. Topics tagged [stretch]{.tag .tag-stretch} are the first to go if we run behind. The current week is highlighted.
+
+{{< include _schedule.md >}}

@@ -1,0 +1,42 @@
+/*-- scss:defaults --*/
+// "Plain academic": a quiet faculty-page look, serif text, almost no color
+$slate: #222; $deep: #111; $accent: #1f4e79; $stone: #666; $muted: #666; $green: #2f6b45; $sand: #ddd; $cream: #fff;
+$body-bg: #ffffff; $body-color: #222; $link-color: #1f4e79; $primary: #1f4e79;
+$font-family-sans-serif: "Source Serif 4", Georgia, serif;
+$headings-font-family: "Libre Franklin", "Helvetica Neue", Arial, sans-serif;
+$headings-font-weight: 700; $headings-color: #111;
+$label-font: "Libre Franklin", sans-serif; $label-case: none; $label-spacing: 0; $label-size: .85rem;
+$card-bg: #fff; $radius: 0; $font-size-root: 18px;
+$navbar-fg: #333; $navbar-hl: #1f4e79; $footer-bg: #fff;
+$hero-title-size: clamp(1.7rem, 2.6vw, 2.2rem);
+
+/*-- scss:rules --*/
+:root { --rule: #d9d9d9; }
+.navbar { border-bottom: 1px solid #d9d9d9; }
+.navbar .nav-link, .navbar-title { font-family: $headings-font-family; text-transform: none; letter-spacing: 0; font-size: .95rem; }
+.navbar-title { font-weight: 700; color: #111 !important; }
+.navbar .nav-link.active { color: #1f4e79 !important; box-shadow: none; text-decoration: underline; text-underline-offset: 6px; }
+.course-hero { border-bottom: 2px solid #111;
+  .label { font-family: $headings-font-family; text-transform: none; letter-spacing: 0; color: #666; margin-top: .9rem; font-size: .95rem; font-weight: 500; }
+  .meta { font-family: $headings-font-family; font-size: .85rem; }
+}
+h2 { font-size: 1.15rem; text-transform: uppercase; letter-spacing: .06em; border-bottom: 1px solid #111; }
+.announcements-head { border: 0; }
+.announcement, details.older-announcements .announcement {
+  border: 0; border-bottom: 1px solid var(--rule); border-radius: 0; padding: .4rem 0 .9rem; margin: 0 0 .6rem;
+  &.pinned { border-left: 0; background: #f6f6f2; padding: .9rem 1rem; }
+  .ann-meta { font-family: $headings-font-family; text-transform: none; letter-spacing: 0; font-size: .85rem; color: #666; font-weight: 500; }
+  h3 { font-size: 1.15rem; }
+}
+.ann-new { background: #1f4e79 !important; }
+.card-box { border: 0; border-top: 2px solid #111; padding: .7rem 0 0; background: none; }
+.this-week { border-left: 0 !important; }
+.week-row .wk, .day-name, .schedule-head div, .unit-label, .tag, .btn-course, .rhythm .d, details.older-announcements > summary, .this-week .wk, .this-week .day b {
+  font-family: $headings-font-family !important; letter-spacing: 0 !important; text-transform: none !important; }
+.week-row { border-radius: 0; }
+.week-row .wk b { color: #111; }
+.unit-label { color: #111; font-weight: 700; font-size: .95rem; }
+.tag { border-radius: 0; }
+.btn-course { background: none; color: #1f4e79 !important; border: 1px solid #1f4e79; border-radius: 0; }
+.week-row.current { box-shadow: inset 3px 0 0 #1f4e79; background: #f6f6f2; }
+.rhythm { border-radius: 0; }

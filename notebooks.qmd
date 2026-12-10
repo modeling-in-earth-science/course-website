@@ -1,0 +1,19 @@
+---
+body-classes: hero-page
+title: Notebooks
+listing:
+  contents: notebooks
+  type: table
+  sort: "filename asc"
+  fields: [title, filename]
+  field-display-names:
+    filename: File
+  filter-ui: false
+  sort-ui: false
+---
+
+{{< include _hero.md >}}
+
+## Notebooks
+
+Read-only copies of the course notebooks. To work on one, `git pull` the course-materials repo and copy the notebook into your own repo's `weekNN/` folder.

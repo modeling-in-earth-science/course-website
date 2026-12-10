@@ -1,0 +1,8 @@
+project:
+  output-dir: _site-bold
+website:
+  navbar:
+    background: "#000000"
+format:
+  html:
+    theme: [cosmo, assets/course.scss, assets/skin-bold.scss]

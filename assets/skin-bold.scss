@@ -1,0 +1,39 @@
+/*-- scss:defaults --*/
+// "Bold": white page, heavy black type, one coral accent (from your Helena slide theme)
+$slate: #1b1b1b; $deep: #000; $accent: #e15c3d; $stone: #555; $muted: #5a5a5a; $green: #16766f; $sand: #eee; $cream: #fff;
+$body-bg: #ffffff; $body-color: #1b1b1b; $link-color: #c2431f; $primary: #e15c3d;
+$font-family-sans-serif: "Public Sans", system-ui, sans-serif;
+$headings-font-family: "Archivo", system-ui, sans-serif;
+$headings-font-weight: 800; $headings-color: #000;
+$label-font: "Archivo", sans-serif; $label-spacing: .04em; $label-size: .78rem;
+$card-bg: #fff; $radius: 0; $footer-bg: #fff;
+$hero-title-size: clamp(2.2rem, 5vw, 4rem);
+
+/*-- scss:rules --*/
+:root { --rule: #1b1b1b; }
+.navbar .nav-link, .navbar-title { font-family: $headings-font-family; letter-spacing: .03em; }
+.navbar .nav-link.active { box-shadow: inset 0 -4px 0 #e15c3d; }
+.course-hero { border-bottom: 4px solid #000; padding-top: 2rem;
+  h1 { font-weight: 900; letter-spacing: -.02em; line-height: .95; }
+  .label { font-family: $headings-font-family; color: #e15c3d; letter-spacing: .04em; }
+}
+h2 { font-weight: 900; border-bottom: 0; font-size: 1.6rem; letter-spacing: -.01em; }
+.announcements-head { border-bottom: 0; }
+.announcement, details.older-announcements .announcement { border: 2px solid #000; border-radius: 0; box-shadow: 5px 5px 0 #000;
+  &.pinned { border-left: 2px solid #000; box-shadow: 5px 5px 0 #e15c3d; }
+  .ann-meta { font-family: $headings-font-family; letter-spacing: .04em; color: #000; }
+  h3 { font-weight: 800; }
+}
+.card-box { border: 2px solid #000; }
+.this-week { border-left: 2px solid #000 !important; background: #e15c3d !important; color: #fff;
+  .box-title, .wk, .day b { color: #000 !important; font-family: $headings-font-family; }
+  .day, .reading, a { color: #fff !important; }
+}
+.week-row .wk, .day-name, .schedule-head div, .tag, .btn-course, .rhythm .d, details.older-announcements > summary { font-family: $headings-font-family !important; }
+.week-row { border-bottom: 1px solid #ccc; border-radius: 0; }
+.unit-label { color: #000; font-size: .9rem; font-weight: 900; }
+.unit-label::after { height: 2px; background: #000; }
+.week-row .wk b { color: #000; font-size: .95rem; }
+.week-row.current { box-shadow: inset 6px 0 0 #e15c3d; background: #fff4f1; }
+.btn-course { background: #000; border-radius: 0; }
+.tag { border-radius: 0; }

@@ -1,0 +1,48 @@
+---
+body-classes: hero-page
+title: Home
+pagetitle: "Numerical Modeling in Earth Science"
+---
+
+{{< include _hero.md >}}
+
+:::: {.home-grid}
+
+::: {.home-main}
+
+```{=html}
+<div class="announcements-head"><h2>Announcements</h2></div>
+```
+
+{{< include _announcements.md >}}
+
+:::
+
+::: {.home-side}
+
+```{=html}
+<div class="card-box this-week" id="this-week"><div class="box-title">This week</div><p>See the <a href="schedule.html">schedule</a>.</p></div>
+```
+
+::: {.card-box}
+### Quick links
+
+```{=html}
+<ul class="quick-links">
+  <li><a href="schedule.html">Schedule</a><span>What's happening each week, with readings</span></li>
+  <li><a href="notebooks.html">Notebooks</a><span>Lecture demos and labs, readable in the browser</span></li>
+  <li><a href="https://github.com/">Course materials repo</a><span>git pull before every class</span></li>
+  <li><a href="https://brightspace.vanderbilt.edu">Brightspace</a><span>Grades, reading responses, textbook PDFs</span></li>
+</ul>
+```
+:::
+
+::: {.card-box}
+### How a week works
+
+**Monday** lecture, with live code demos. **Monday to Wednesday** reading response on Brightspace. **Wednesday** lab notebook in class. **Due next Monday** homework, the last Part of the lab, pushed to your personal repo.
+:::
+
+:::
+
+::::
