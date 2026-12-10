@@ -68,3 +68,6 @@ a:hover { color: $ds-red; }
 .nav-footer { color: $ds-light; a { color: $ds-yellow; } }
 footer.footer { background: $ds-teal; border-top: 0; }
 .footer .nav-footer, .nav-footer-left, .nav-footer-right { color: $ds-light !important; }
+
+// Header band runs edge to edge on wide screens (content stays aligned with the page)
+.course-hero { box-shadow: 0 0 0 100vmax #335c67; clip-path: inset(0 -100vmax); }
