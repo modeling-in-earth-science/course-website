@@ -16,4 +16,4 @@ listing:
 
 ## Notebooks
 
-Read-only copies of the course notebooks. To work on one, `git pull` the course-materials repo and copy the notebook into your own repo's `weekNN/` folder.
+Read-only copies of the course notebooks. To work on one, `git pull` the course-materials repo and copy the notebook into your own repo's `lectures/` or `labs/` folder.

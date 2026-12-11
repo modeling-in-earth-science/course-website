@@ -33,8 +33,17 @@ From Week 4 on, every week has the same rhythm. Weeks 1–3 are all lecture, wit
 
 ## Grading
 
-::: {.callout-note appearance="simple"}
-To be finalized. Draft: an ODE project (a box model, ideally from your own research; assigned Week 6, talks Week 10), a PDE project delivered as a notebook on GitHub (assigned Week 11, presented Week 15), about 12 weekly homeworks (lowest 2 dropped), and reading responses graded for completion. Grades are posted on Brightspace.
+There are no exams. Your grade comes from weekly work and two projects. Grades are posted on Brightspace.
+
+::: {.grade-table}
+| What | Weight | Details |
+|------|-------:|---------|
+| Homework | 35% | About 12 weekly assignments, each the last Part of that week's lab, pushed to GitHub. Homework 0 (setup) counts as one. Lowest one dropped. |
+| Reading responses | 15% | Monday-to-Wednesday quizzes on Brightspace, graded for completion. Lowest one dropped. |
+| ODE project | 20% | A box model, ideally from your own research. Assigned Week 6, talks Week 10. |
+| PDE project (final) | 25% | A notebook on GitHub modeling something in space and time. Assigned Week 11, presented Week 15. |
+| Participation | 5% | In-class exercises and showing up to labs. |
+| **Total** | **100%** | |
 :::
 
 :::
@@ -55,7 +64,7 @@ To be finalized. Draft: an ODE project (a box model, ideally from your own resea
 ### Where things live
 
 - **This website:** what to do each week, and readable copies of the notebooks
-- **GitHub:** where you work. Pull the course-materials repo, copy the notebook into your personal repo's `weekNN/` folder, push your work there
+- **GitHub:** where you work. Pull the course-materials repo, copy the notebook into your personal repo's `lectures/` or `labs/` folder, push your work there
 - **Brightspace:** grades, reading responses, textbook PDFs
 :::
 

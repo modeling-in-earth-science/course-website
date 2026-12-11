@@ -173,3 +173,10 @@ details.older-announcements {
 .hero-page #title-block-header { display: none; }
 .hero-page main.content { padding-top: 0; }
 .hero-page #quarto-document-content { padding-top: 0 !important; }
+
+.grade-table table {
+  width: 100%;
+  th { background: #335c67; color: #fff; }
+  td, th { padding: 0.5rem 0.8rem; vertical-align: top; }
+  td:nth-child(2) { white-space: nowrap; font-weight: 600; }
+}
