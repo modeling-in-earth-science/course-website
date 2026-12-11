@@ -3,7 +3,7 @@
 #
 # first-monday sets the dates: week N starts first-monday + 7*(N-1) days.
 # To move a single week (spring break, a holiday), give it its own `dates:`.
-first-monday: 2027-01-11   # TODO: confirm the first Monday of the semester
+first-monday: 2027-01-11   # first day of semester
 
 # Optional per-week fields:
 #   tags:  lab, stretch, project   (small colored labels)
@@ -15,7 +15,7 @@ weeks:
     unit: "Unit 1 · What a model is · Weeks 1–2"
     mon: "Syllabus and setup (course repo and personal repo), then: what is a model? Reservoirs, fluxes, steps in model building"
     wed: "Newton's cooling as a model: from a sentence to dT/dt = −k(T − T_env). Live demo: step it forward in a loop"
-    reading: "S&K Ch 1, pp. 1–11 (skip pp. 14–20). V Ch 2 (Eq. 2.4)"
+    reading: "S&K Ch 1, pp. 10-14 (stop at Basic definitions and concepts). V Ch 1. Optional: V Eq. 2.4 if you want a preview"
     links:
       - text: Week 1 materials
   - week: 2
