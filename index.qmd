@@ -30,7 +30,7 @@ pagetitle: "Numerical Modeling in Earth Science"
 ```{=html}
 <ul class="quick-links">
   <li><a href="schedule.html">Schedule</a><span>What's happening each week, with readings</span></li>
-  <li><a href="notebooks.html">Notebooks</a><span>Lecture demos and labs, readable in the browser</span></li>
+  <li><a href="notebooks.html">Notebooks</a><span>Class notebooks and homework, readable in the browser</span></li>
   <li><a href="https://github.com/">Course materials repo</a><span>git pull before every class</span></li>
   <li><a href="https://brightspace.vanderbilt.edu">Brightspace</a><span>Grades, reading responses, textbook PDFs</span></li>
 </ul>
@@ -40,8 +40,7 @@ pagetitle: "Numerical Modeling in Earth Science"
 ::: {.card-box}
 ### How a week works
 
-**Monday** lecture, with live code demos. **Monday to Wednesday** reading response on Brightspace. **Wednesday** lab notebook in class. **Due next Monday** homework, the last Part of the lab, pushed to your personal repo.
-:::
+**Monday** class, with live code demos. **Monday to Wednesday** reading response on Brightspace. **Wednesday** class, coding together in the week's notebook. **Due next Monday** homework, a separate notebook pushed to your repo's `homework/` folder.:::
 
 :::
 

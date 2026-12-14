@@ -5,7 +5,7 @@ publishes the site (see `.github/workflows/publish.yml`).
 
 ## Post an announcement
 
-1. Copy `announcements/_TEMPLATE.md` to a new file, e.g. `announcements/2027-02-01-lab4.md`.
+1. Copy `announcements/_TEMPLATE.md` to a new file, e.g. `announcements/2027-02-01-week4.md`.
    (The date in the name just keeps the folder tidy. The `date:` line is what sorts them.)
 2. Fill in `title`, `date`, and the text below the second `---`. Markdown works: **bold**, lists, links.
 3. Commit and push. The site updates in a minute or two.
@@ -24,8 +24,8 @@ Edit `schedule.yml`. Week dates come from `first-monday`; give a week its own
 
 ```yaml
     links:
-      - text: Lab 5 notebook
-        href: notebooks/lab05_nonlinear.html   # leave href out to show "soon"
+      - text: Week 5 notebook
+        href: notebooks/week05_nonlinear.html   # leave href out to show "soon"
 ```
 
 The "This week" box on the home page and the highlighted row on the schedule
